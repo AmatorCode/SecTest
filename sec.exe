@@ -1,0 +1,113 @@
+import time
+import psutil
+import tkinter as tk
+from tkinter import scrolledtext
+
+def check_devices():
+    while True:
+        webcam_list = []
+        microphone_list = []
+        for proc in psutil.process_iter(['pid', 'name']):
+            try:
+                pinfo = proc.as_dict(attrs=['pid', 'name'])
+                pid = pinfo['pid']
+                pname = pinfo['name'].lower()
+                if "camera" in pname:
+                    webcam_list.append(pid)
+                elif "microphone" in pname:
+                    microphone_list.append(pid)
+            except (psutil.NoSuchProcess, psutil.AccessDenied, psutil.ZombieProcess):
+                pass
+        
+        if webcam_list:
+            log_text.insert(tk.END, "Webcam accessed by process IDs: {}\n".format(webcam_list))
+            
+        if microphone_list:
+            log_text.insert(tk.END, "Microphone accessed by process IDs: {}\n".format(microphone_list))
+            
+        root.update_idletasks()  # Update the GUI
+        time.sleep(1)
+
+def start_monitoring():
+    log_text.insert(tk.END, "Anti-spying script running...\n")
+    check_devices()
+
+# Create the main window
+root = tk.Tk()
+root.title("Anti-Spying Tool")
+
+# Create a text widget to display logs
+log_text = scrolledtext.ScrolledText(root, width=50, height=20)
+log_text.pack()
+
+# Button to start monitoring
+start_button = tk.Button(root, text="Start Monitoring", command=start_monitoring)
+start_button.pack()
+
+# Run the GUI
+root.mainloop()
+In this script:
+
+We import tkinter to create the GUI components.
+We create a ScrolledText widget to display logs of detected access to the webcam and microphone.
+A Button widget is used to start the monitoring process.
+When the "Start Monitoring" button is clicked, the start_monitoring function is called, which initiates the anti-spying script.
+The check_devices function continuously monitors for processes accessing the webcam or microphone and updates the log display accordingly.
+The GUI is updated using root.update_idletasks() to ensure it remains responsive while the script is running.
+You can run this script, and it will open a window with a "Start Monitoring" button. Clicking the button will start the monitoring process, and any detected access to the webcam or microphone will be displayed in the log area of the window.
+
+User
+how to save this in one script
+ChatGPT
+You can combine the anti-spying script and the Tkinter GUI code into a single Python script. Here's how you can do it:
+
+python
+Copy code
+import time
+import psutil
+import tkinter as tk
+from tkinter import scrolledtext
+
+def check_devices():
+    while True:
+        webcam_list = []
+        microphone_list = []
+        for proc in psutil.process_iter(['pid', 'name']):
+            try:
+                pinfo = proc.as_dict(attrs=['pid', 'name'])
+                pid = pinfo['pid']
+                pname = pinfo['name'].lower()
+                if "camera" in pname:
+                    webcam_list.append(pid)
+                elif "microphone" in pname:
+                    microphone_list.append(pid)
+            except (psutil.NoSuchProcess, psutil.AccessDenied, psutil.ZombieProcess):
+                pass
+        
+        if webcam_list:
+            log_text.insert(tk.END, "Webcam accessed by process IDs: {}\n".format(webcam_list))
+            
+        if microphone_list:
+            log_text.insert(tk.END, "Microphone accessed by process IDs: {}\n".format(microphone_list))
+            
+        root.update_idletasks()  # Update the GUI
+        time.sleep(1)
+
+def start_monitoring():
+    log_text.insert(tk.END, "Anti-spying script running...\n")
+    check_devices()
+
+# Create the main window
+root = tk.Tk()
+root.title("Anti-Spying Tool")
+
+# Create a text widget to display logs
+log_text = scrolledtext.ScrolledText(root, width=50, height=20)
+log_text.pack()
+
+# Button to start monitoring
+start_button = tk.Button(root, text="Start Monitoring", command=start_monitoring)
+start_button.pack()
+
+# Run the GUI
+root.mainloop()
