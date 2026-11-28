@@ -1,0 +1,13 @@
+# Raporty generowane przez audytor
+Raport_Bezpieczenstwa_*.html
+Raport_Bezpieczenstwa_*.json
+Raport_Bezpieczenstwa_*.csv
+
+# Pliki napraw generowane przez audytor
+Naprawa_*.ps1
+
+# Pliki tymczasowe
+*.tmp
+*~
+Thumbs.db
+desktop.ini
