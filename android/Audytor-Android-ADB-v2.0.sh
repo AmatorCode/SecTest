@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # =====================================================================
 #  Audytor Bezpieczenstwa Android przez ADB  (wersja 2.0)
-#  Amator Code (c) 2026. Wszelkie prawa zastrzezone.
+#  Amator Code (c) 2026. Darmowe do uzytku prywatnego i firmowego, bez prawa sprzedazy - patrz plik LICENSE.
 # ---------------------------------------------------------------------
 #  Uruchamiasz na KOMPUTERZE (Fedora/Linux). Telefon podlaczasz KABLEM.
 #  Skrypt przez ADB odczytuje konfiguracje telefonu (tylko odczyt) i

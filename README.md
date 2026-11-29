@@ -2,7 +2,7 @@
 
 Zestaw narzędzi **tylko do odczytu** do audytu bezpieczeństwa systemu — **Windows 11**, **Linux** (Fedora/Kali) i **Android**. Żaden ze skryptów nie zmienia ustawień systemu; proponowane naprawy trafiają do osobnego pliku, który uruchamiasz ręcznie po przejrzeniu.
 
-Autor: **Amator Code** · © 2026 · Licencja: **MIT**
+Autor: **Amator Code** · © 2026 · Licencja: **darmowa, bez prawa sprzedaży** (oparta na MIT)
 
 > ⚠️ Narzędzia diagnostyczne do audytu **własnego** sprzętu. Wykrywanie zagrożeń opiera się na heurystyce — te same ustawienia i programy bywają używane legalnie. **Zweryfikuj każde zgłoszenie przed zmianą czegokolwiek.**
 
@@ -92,4 +92,4 @@ chmod +x Audytor-Android-ADB-v2.0.sh
 
 ## Licencja
 
-Projekt objęty licencją **MIT** — zobacz plik [`LICENSE`](LICENSE). © 2026 Amator Code.
+Oprogramowanie jest **darmowe** do użytku **prywatnego i komercyjnego** (również w firmach), ale **nie wolno go sprzedawać** ani pobierać za nie opłat — zobacz plik [`LICENSE`](LICENSE). Licencja jest oparta na MIT z dodaną klauzulą zakazu sprzedaży; ze względu na to ograniczenie jest to licencja typu *source-available*, a nie klasyczny open source zatwierdzony przez OSI. © 2026 Amator Code.

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # =====================================================================
 #  Audytor Bezpieczenstwa Android  (wersja 2.0)
-#  Amator Code (c) 2026. Wszelkie prawa zastrzezone.
+#  Amator Code (c) 2026. Darmowe do uzytku prywatnego i firmowego, bez prawa sprzedazy - patrz plik LICENSE.
 # ---------------------------------------------------------------------
 #  Narzedzie TYLKO DO ODCZYTU dla telefonu/tabletu z Androidem.
 #  Audytuje konfiguracje bezpieczenstwa i NIE zmienia zadnych ustawien.
