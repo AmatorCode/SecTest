@@ -1,0 +1,12 @@
+# Konfiguracja przycisku "Sponsor" wyswietlanego nad repozytorium na GitHubie.
+# Odkomentuj wybrane linie i wpisz swoje nazwy uzytkownika/linki.
+# Dopoki wszystko jest zakomentowane, przycisk sie nie pojawia.
+#
+# Dokumentacja: https://docs.github.com/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
+
+# github: [TWOJ-LOGIN]                       # wymaga dolaczenia do GitHub Sponsors
+# ko_fi: TWOJ-LOGIN                           # https://ko-fi.com/
+# buy_me_a_coffee: TWOJ-LOGIN                 # https://www.buymeacoffee.com/
+# liberapay: TWOJ-LOGIN                       # https://liberapay.com/
+# patreon: TWOJ-LOGIN                         # https://www.patreon.com/
+# custom: ['https://paypal.me/TWOJ-LOGIN']    # dowolny wlasny link (np. PayPal)

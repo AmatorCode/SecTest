@@ -90,6 +90,16 @@ chmod +x Audytor-Android-ADB-v2.0.sh
 - Skrypty **niczego nie zmieniają** — tylko czytają i raportują.
 - Wykrywanie to **heurystyka**; możliwe fałszywe trafienia. Uruchamiasz na **własną odpowiedzialność**; przed naprawą zrób kopię/punkt przywracania.
 
+## Wsparcie projektu
+
+Projekt jest i pozostaje **darmowy** (licencja MIT). Jeśli chcesz wesprzeć jego rozwój, jest kilka dróg — wszystkie **obok** licencji, nie zmieniają praw do kodu:
+
+- **GitHub Sponsors / darowizny** — po skonfigurowaniu pliku [`.github/FUNDING.yml`](.github/FUNDING.yml) nad repozytorium pojawia się przycisk **„Sponsor"**. Obsługiwane m.in. GitHub Sponsors, Ko-fi, Buy Me a Coffee, Liberapay, PayPal. Wystarczy odkomentować odpowiednią linię i wpisać swój login/link.
+- **Płatne wsparcie / konsultacje** — pomoc we wdrożeniu, dostosowanie audytu do konkretnej firmy, wyjaśnienie wyników.
+- **Wersja „Pro"** — podstawowy audyt zostaje darmowy, a płatne są dodatki (np. raport zbiorczy dla wielu komputerów, integracje, automatyczne harmonogramy).
+
+> MIT pozwala każdemu używać i sprzedawać kod bez opłat na Twoją rzecz, więc zarobek buduje się obok — na darowiznach, usługach i dodatkach, a nie na samej licencji.
+
 ## Licencja
 
 Projekt objęty licencją **MIT** — zobacz plik [`LICENSE`](LICENSE). Możesz go swobodnie używać, modyfikować i rozpowszechniać (również komercyjnie), zachowując informację o autorstwie. © 2026 Amator Code.
