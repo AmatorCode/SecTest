@@ -1,63 +1,21 @@
-Licencja Amator Code 1.0 (oparta na MIT, z zakazem sprzedaży)
-Amator Code License 1.0 (based on MIT, no-sale)
+MIT License
 
 Copyright (c) 2026 Amator Code
 
---------------------------------------------------------------------- [PL]
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-Niniejszym udziela się każdej osobie oraz każdemu podmiotowi (w tym
-firmom i organizacjom) nieodpłatnego prawa do korzystania, kopiowania,
-modyfikowania, łączenia, publikowania i rozpowszechniania tego
-oprogramowania oraz powiązanej dokumentacji ("Oprogramowanie"), do celów
-prywatnych i komercyjnych, z zastrzeżeniem poniższych warunków:
-
-1. ZAKAZ SPRZEDAŻY. Oprogramowania ani jego pochodnych nie wolno
-   sprzedawać ani pobierać za nie opłaty (w tym opłat licencyjnych czy
-   abonamentowych za samo Oprogramowanie). Oprogramowanie ma pozostać
-   darmowe. Dozwolone jest komercyjne UŻYWANIE Oprogramowania (również
-   wewnątrz firm); zakazana jest jego odpłatna dystrybucja lub sprzedaż.
-
-2. ZACHOWANIE NOTY. Powyższa nota o prawach autorskich oraz niniejsza
-   nota licencyjna muszą być dołączone do wszystkich kopii lub istotnych
-   części Oprogramowania.
-
-OPROGRAMOWANIE JEST DOSTARCZANE "TAK JAK JEST", BEZ JAKIEJKOLWIEK
-GWARANCJI, WYRAŹNEJ LUB DOROZUMIANEJ, W TYM GWARANCJI PRZYDATNOŚCI
-HANDLOWEJ, PRZYDATNOŚCI DO OKREŚLONEGO CELU I NIENARUSZANIA PRAW. AUTORZY
-LUB POSIADACZE PRAW AUTORSKICH W ŻADNYM WYPADKU NIE PONOSZĄ
-ODPOWIEDZIALNOŚCI ZA JAKIEKOLWIEK ROSZCZENIA, SZKODY LUB INNE
-ZOBOWIĄZANIA, WYNIKAJĄCE Z UŻYWANIA OPROGRAMOWANIA LUB INNYCH DZIAŁAŃ
-Z NIM ZWIĄZANYCH.
-
---------------------------------------------------------------------- [EN]
-
-Permission is hereby granted, free of charge, to any person or entity
-(including companies and organizations) obtaining a copy of this software
-and associated documentation files (the "Software"), to use, copy,
-modify, merge, publish, and distribute the Software for private and
-commercial purposes, subject to the following conditions:
-
-1. NO SALE. The Software and its derivatives may not be sold, nor may any
-   fee be charged for the Software itself (including license or
-   subscription fees for the Software). The Software must remain free of
-   charge. Commercial USE of the Software (including inside companies) is
-   permitted; paid distribution or sale of the Software is not.
-
-2. NOTICE. The above copyright notice and this license notice shall be
-   included in all copies or substantial portions of the Software.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
-THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
-FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
---------------------------------------------------------------------- [i]
-
-Uwaga / Note: ze względu na warunek zakazu sprzedaży (punkt 1) niniejsza
-licencja NIE jest licencją open source zatwierdzoną przez OSI — jest to
-licencja "source-available". Treść poza punktem 1 odpowiada licencji MIT.
-Due to the no-sale clause (point 1), this is a source-available license,
-not an OSI-approved open-source license. Otherwise it mirrors the MIT License.
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

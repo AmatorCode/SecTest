@@ -1,7 +1,7 @@
 <#
 =====================================================================
   Audytor Bezpieczenstwa Windows 11  (wersja 3.3)
-  Amator Code (c) 2026. Darmowe do uzytku prywatnego i firmowego, bez prawa sprzedazy - patrz plik LICENSE.
+  Amator Code (c) 2026. Licencja MIT - patrz plik LICENSE.
 ---------------------------------------------------------------------
   Narzedzie TYLKO DO ODCZYTU. Audytuje wlasny komputer i NIE zmienia
   zadnych ustawien. Naprawy sa zapisywane do osobnego pliku Naprawa.ps1,

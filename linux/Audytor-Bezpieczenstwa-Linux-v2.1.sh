@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # =====================================================================
 #  Audytor Bezpieczenstwa Linux  (wersja 2.1)  -  Fedora + Kali
-#  Amator Code (c) 2026. Darmowe do uzytku prywatnego i firmowego, bez prawa sprzedazy - patrz plik LICENSE.
+#  Amator Code (c) 2026. Licencja MIT - patrz plik LICENSE.
 # ---------------------------------------------------------------------
 #  Narzedzie TYLKO DO ODCZYTU. Audytuje wlasny komputer i NIE zmienia
 #  zadnych ustawien. Proponowane naprawy zapisuje do osobnego pliku
